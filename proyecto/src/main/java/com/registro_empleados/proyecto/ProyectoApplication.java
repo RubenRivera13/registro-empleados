@@ -1,4 +1,4 @@
-package com.registro_emlpleados.proyecto;
+package com.registro_empleados.proyecto;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
